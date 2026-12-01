@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Venkatesh 👋
 
-<!--
-**venkygoud4518-oss/venkygoud4518-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Front-End Developer | Open to Junior Opportunities | United Kingdom 🇬🇧
 
-Here are some ideas to get you started:
+I build responsive, accessible and user-friendly web interfaces. I enjoy turning ideas into practical applications, solving problems and collaborating with teams to create useful digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio:** [venkygoud4518-oss.github.io](https://venkygoud4518-oss.github.io/)
+
+## Technology Toolkit
+
+- **Front end:** HTML, CSS, JavaScript, React.js, Bootstrap
+- **Version control:** Git, GitHub
+- **Databases:** SQL, MongoDB
+- **Emerging technology:** Generative AI
+
+## Featured Project
+
+### Personal Powers
+
+An interactive application for exploring and organising personal and professional strengths. It has a React front end and a separate Express/MongoDB API.
+
+- [View the front-end repository](https://github.com/venkygoud4518-oss/personal-powers-frontend)
+- [View the back-end repository](https://github.com/venkygoud4518-oss/personal-powers-backend)
+
+## What I Bring
+
+- Responsive UI development and attention to usability
+- Practical project development and problem-solving
+- Git-based collaboration and code management
+- A commitment to clear communication and continuous improvement
+
+## Open to Opportunities
+
+I'm interested in Junior Front-End Developer and entry-level web development opportunities in the UK.
+
+## Connect
+
+- [Portfolio website](https://venkygoud4518-oss.github.io/)
+- [GitHub repositories](https://github.com/venkygoud4518-oss?tab=repositories)
